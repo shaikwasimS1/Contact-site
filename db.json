@@ -1,0 +1,23 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "name": "a title",
+      "email": 100,
+      "textarea": "Area"
+    },
+    {
+      "id": "2",
+      "name": "another title",
+      "email": 200,
+      "textarea": "Area"
+    },
+    {
+      "id": "3601",
+      "name": "Shaik Wasim",
+      "email": "wasim07052003@gmail.com",
+      "textarea": "saaaa"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

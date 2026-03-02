@@ -1,0 +1,22 @@
+
+.navWrapper{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navWrapper>ul{
+  display: flex;
+  gap: 20px;
+  padding-right: 20px;
+  margin-right: 70px;
+}
+.navWrapper>ul>li>a{
+  text-decoration: none;
+  color: #2E2E2E;
+  font-weight: 500;
+  
+}
+.navWrapper>ul>li{
+  list-style: none;
+}

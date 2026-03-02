@@ -1,0 +1,11 @@
+.contactWrapper>h1{
+    font-size: 48px;
+    font-weight: 800;
+    padding-top: 50px;
+}
+.contactWrapper>p{
+    font-weight: 500;
+    max-width: 975px;
+    padding-top: 20px;
+
+}

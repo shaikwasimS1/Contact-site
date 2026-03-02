@@ -1,0 +1,67 @@
+.btn1{
+    display: flex;
+    gap: 32px;
+    margin-bottom: 20px;
+}
+
+.contactWrapper{
+    display: flex;
+    padding:0px 20px;
+}
+
+.formControl{
+    display: flex;
+    width: 100%;
+    flex-direction:column;
+    position: relative;
+    margin-top: 40px;
+}
+
+.formControl input{
+    height: 40px;
+    padding: 20px;
+}
+
+.formControl label{
+    font-size: 14px;
+    position: absolute;
+    top: -12px;
+    left: 20px;
+    padding:0px 10px;
+    background-color: #fff;
+
+}
+
+form>div:nth-child(3)>textarea{
+    height: 120px;
+    margin-bottom: 20px;
+     padding: 20px;
+}
+
+.listItems>ul>li{
+    padding: 10px 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
